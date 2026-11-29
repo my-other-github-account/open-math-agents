@@ -287,7 +287,7 @@ private theorem genEq (j n : ℕ) (hn : n < 3^j) : (gen j).getD n 0=w (tag n 0) 
 end OMA.S_oeis_a276204
 open OMA.S_oeis_a276204
 
-theorem OMA.solution : type_of% OMA.S_oeis_a276204.main := by
+theorem OMA.solution : type_of% @OMA.S_oeis_a276204.main := by
   constructor
   · intro n; rw [a,prefixEq _ _ (le_refl _),digitsTag]; split_ifs
     · simpa only [Nat.zero_add] using weq ((Nat.digits 3 n).idxOf 2)
